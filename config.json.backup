@@ -1,0 +1,11 @@
+{
+  "perfil": {
+    "experiencia": "3 años",
+    "tecnologias_principales": ["C", "Python", "C#"],
+    "fortalezas": ["sistemas", "concurrencia", "bajo nivel"],
+    "debilidades": ["desarrollo web"],
+    "nivel": "junior"
+  },
+  "modelo": "gemini-2.5-flash",
+  "historial_archivo": "analisis.json"
+}

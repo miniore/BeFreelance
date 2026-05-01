@@ -1,0 +1,39 @@
+{
+  "perfil": {
+    "experiencia": "3",
+    "tecnologias_principales": [
+      "C",
+      "Python",
+      "C++",
+      "C#",
+      "Bash",
+      "Javascript",
+      "CSS",
+      "HTML"
+    ],
+    "fortalezas": [
+      "autonomia",
+      "comunicación",
+      "inglés",
+      "resolucion de problemas",
+      "sistemas",
+      "bajo nivel",
+      "concurrencia",
+      "algoritmos",
+      "redes",
+      "testing",
+      "linux"
+    ],
+    "debilidades": [
+      "DevOps",
+      "cloud",
+      "mobile",
+      "machine learning",
+      "gestion de equipos",
+      "ventas/clientes"
+    ],
+    "nivel": "junior"
+  },
+  "modelo": "gemini-2.5-flash",
+  "historial_archivo": "analisis.json"
+}
